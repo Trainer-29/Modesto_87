@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Modesto_87 — F1 25 Community</title>
+  <meta name="description" content="Community matura per F1 25: MCR, WIR, IRC. Live serali, Fantacalcio & Fanta F1. Assistenza via ticket.">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Salta al contenuto</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#" class="brand" aria-label="Home">
+        <span class="brand-logo">M87</span>
+        <span class="brand-text">Modesto_87</span>
+      </a>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Cambia tema" title="Tema chiaro/scuro">
+          <span class="sun">☀️</span><span class="moon">🌙</span>
+        </button>
+        <button class="nav-toggle" aria-label="Apri menu" aria-expanded="false">
+          <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+
+      <nav class="nav" aria-label="Principale">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#dashboard">Dashboard</a></li>
+          <li><a class="nav-link" href="#campionati">Campionati</a></li>
+          <li><a class="nav-link" href="#live">Live serali</a></li>
+          <li><a class="nav-link" href="#fantasy">Fantacalcio & Fanta F1</a></li>
+          <li><a class="nav-link" href="#hall">Hall of Fame</a></li>
+          <li><a class="nav-link" href="#community">Community</a></li>
+          <li><a class="nav-link" href="#assistenza">Assistenza</a></li>
+          <li><a class="nav-link highlight" href="https://www.twitch.tv/modesto_87__" target="_blank" rel="noopener">Twitch live</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO (pallini + liquid glass selettivo) -->
+    <section class="hero" aria-label="Presentazione">
+      <canvas id="particles" aria-hidden="true"></canvas>
+      <div class="container hero-content liquid-glass reveal">
+        <h1 class="hero-title">F1 25 • Community</h1>
+        <p class="hero-subtitle">Campionati seri, regole chiare, reclami a fine gara e una community matura.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://www.twitch.tv/modesto_87__" target="_blank" rel="noopener">
+            Guarda la live
+            <span class="btn-glow"></span>
+          </a>
+          <a class="btn btn-outline" href="https://discord.gg/RNuHYhWRgX" target="_blank" rel="noopener">
+            Entra su Discord
+            <span class="btn-glow"></span>
+          </a>
+        </div>
+        <div class="hero-tags">
+          <span class="tag">MCR • WIR • IRC</span>
+          <span class="tag">Open lobby F1 25</span>
+          <span class="tag">Carriere co-op</span>
+          <span class="tag">Football Manager 26</span>
+          <span class="tag">Fantacalcio Serie A/B • Fanta F1</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="section section-alt-blue">
+      <div class="container">
+        <div class="dash-head">
+          <div class="live-flag">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span class="live-text">IN PISTA QUASI OGNI SERA</span>
+          </div>
+          <div class="dash-actions">
+            <a class="btn btn-primary" href="https://www.twitch.tv/modesto_87__" target="_blank" rel="noopener">Vai su Twitch</a>
+            <a class="btn btn-ghost" href="https://discord.gg/RNuHYhWRgX" target="_blank" rel="noopener">Apri ticket</a>
+          </div>
+        </div>
+
+        <div class="dash-grid">
+          <div class="dash-card glass reveal tilt">
+            <h3>MCR — Campionato principale</h3>
+            <ul class="list stylized">
+              <li><strong>Prestazioni:</strong> realistiche</li>
+              <li><strong>Orario:</strong> lun–ven 18:00</li>
+              <li><strong>Scuderie:</strong> assegnazione dinamica (ranking + abbonamenti)</li>
+              <li><strong>Reclami:</strong> sempre a fine gara</li>
+              <li><strong>Danni:</strong> simulazione</li>
+              <li><strong>Partecipazione:</strong> nessun obbligo</li>
+            </ul>
+          </div>
+
+          <div class="dash-card glass reveal tilt">
+            <h3>WIR — Mercoledì sera</h3>
+            <ul class="list stylized">
+              <li><strong>Categorie:</strong> F1 & F2</li>
+              <li><strong>Start:</strong> 21:30</li>
+              <li><strong>Telecronaca:</strong> presente</li>
+              <li><strong>Quota:</strong> 10 € rimborsabile (–1 € per assenza)</li>
+              <li><strong>Montepremi:</strong> assenze -> premio costruttori</li>
+              <li><strong>Danni:</strong> simulazione</li>
+            </ul>
+          </div>
+
+          <div class="dash-card glass reveal tilt">
+            <h3>IRC — Giovedì sera</h3>
+            <ul class="list stylized">
+              <li><strong>Categoria:</strong> F1</li>
+              <li><strong>Start:</strong> 21:20</li>
+              <li><strong>Telecronaca:</strong> presente</li>
+              <li><strong>Quota:</strong> 10 € rimborsabile (–1 € per assenza)</li>
+              <li><strong>Montepremi:</strong> assenze -> premio piloti</li>
+              <li><strong>Danni:</strong> simulazione</li>
+            </ul>
+          </div>
+
+          <div class="dash-card liquid-glass reveal">
+            <h3>Live serali & extra</h3>
+            <ul class="list stylized">
+              <li><strong>Orario:</strong> lun–ven 21:30</li>
+              <li><strong>Formato:</strong> Open lobby F1 25 • Carriere co-op</li>
+              <li><strong>Extra:</strong> Football Manager 26</li>
+            </ul>
+            <div class="countdown-wrap">
+              <div class="countdown-title">Countdown live serali</div>
+              <div class="countdown">
+                <div class="countdown-seg"><span class="num" id="cd-days">0</span><span class="lab">giorni</span></div>
+                <div class="countdown-seg"><span class="num" id="cd-hours">0</span><span class="lab">ore</span></div>
+                <div class="countdown-seg"><span class="num" id="cd-mins">0</span><span class="lab">min</span></div>
+                <div class="countdown-seg"><span class="num" id="cd-secs">0</span><span class="lab">sec</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAMPIONATI -->
+    <section id="campionati" class="section section-alt-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Campionati F1 25</h2>
+          <p>Serietà, regolamento chiaro e reclami a fine gara. Danni: simulazione.</p>
+        </div>
+
+        <div class="super-switch" role="tablist" aria-label="Seleziona campionato">
+          <button class="switch-btn active" role="tab" aria-selected="true" aria-controls="panel-mcr" id="switch-mcr">MCR</button>
+          <button class="switch-btn" role="tab" aria-selected="false" aria-controls="panel-wir" id="switch-wir">WIR</button>
+          <button class="switch-btn" role="tab" aria-selected="false" aria-controls="panel-irc" id="switch-irc">IRC</button>
+          <span class="switch-underline" aria-hidden="true"></span>
+          <span class="switch-ring" aria-hidden="true"></span>
+        </div>
+
+        <div class="panels">
+          <div class="panel active card tilt reveal" role="tabpanel" id="panel-mcr" aria-labelledby="switch-mcr">
+            <div class="card-header">
+              <h3>MCR — Modesto Championship Racing</h3>
+              <span class="chip">Prestazioni realistiche</span>
+            </div>
+            <p class="card-text">Lun–Ven 18:00. Scuderie assegnate gara per gara (ranking + abbonamenti). Reclami sempre a fine gara. Nessun obbligo di partecipazione. Danni: simulazione.</p>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://www.twitch.tv/modesto_87__" target="_blank" rel="noopener">Segui le gare</a>
+              <a class="btn btn-outline" href="https://discord.gg/RNuHYhWRgX" target="_blank" rel="noopener">Apri ticket</a>
+            </div>
+          </div>
+
+          <div class="panel card tilt reveal" role="tabpanel" id="panel-wir" aria-labelledby="switch-wir">
+            <div class="card-header">
+              <h3>WIR — Mercoledì sera</h3>
+              <span class="chip">Telecronaca & grafiche</span>
+            </div>
+            <ul class="details">
+              <li><strong>Start:</strong> 21:30 • F1 & F2</li>
+              <li><strong>Iscrizione:</strong> 10 € rimborsabili se completi stagione</li>
+              <li><strong>Assenze:</strong> –1 € per gara saltata</li>
+              <li><strong>Montepremi:</strong> assenze -> premio costruttori</li>
+              <li><strong>Danni:</strong> simulazione</li>
+            </ul>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://discord.gg/RNuHYhWRgX" target="_blank" rel="noopener">Iscriviti via Discord</a>
+              <a class="btn btn-outline" href="https://www.twitch.tv/modesto_87__" target="_blank" rel="noopener">Guarda le dirette</a>
+            </div>
+          </div>
+
+          <div class="panel card tilt reveal" role="tabpanel" id="panel-irc" aria-labelledby="switch-irc">
+            <div class="card-header">
+              <h3>IRC — Giovedì sera</h3>
+              <span class="chip">Intro dedicati</span>
+            </div>
+            <ul class="details">
+              <li><strong>Start:</strong> 21:20 • F1</li>
+              <li><strong>Iscrizione:</strong> 10 € rimborsabili se completi stagione</li>
+              <li><strong>Assenze:</strong> –1 € per gara saltata</li>
+              <li><strong>Montepremi:</strong> assenze -> premio piloti</li>
+              <li><strong>Danni:</strong> simulazione</li>
+            </ul>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://discord.gg/RNuHYhWRgX" target="_blank" rel="noopener">Iscriviti via Discord</a>
+              <a class="btn btn-outline" href="https://www.twitch.tv/modesto_87__" target="_blank" rel="noopener">Guarda le dirette</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE SERALI -->
+    <section id="live" class="section section-alt-contrast">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Live serali & contenuti extra</h2>
+          <p>Dal lunedì al venerdì alle 21:30: open lobby F1 25, carriere co-op, Football Manager 26.</p>
+        </div>
+        <div class="grid-2">
+          <div class="info-card glass reveal">
+            <h3>Open lobby F1 25</h3>
+            <p>Corri senza posto fisso, conosci la community e mostra la tua guida con fair play.</p>
+          </div>
+          <div class="info-card glass reveal">
+            <h3>Carriere co-op & FM26</h3>
+            <p>Cooperazione, strategia e gestione. Dietro le quinte delle carriere co-op e dei salvataggi FM26.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FANTASY -->
+    <section id="fantasy" class="section section-alt-blue">
+      <div class="container liquid-glass">
+        <div class="section-header reveal">
+          <h2>Fantacalcio & Fanta Formula 1</h2>
+          <p>Non solo pista: leghe Serie A/B e Fanta F1 per vivere le stagioni fino all’ultimo punto.</p>
+        </div>
+        <div class="grid-2">
+          <div class="info-card glass reveal">
+            <h3>Fantacalcio Serie A & B</h3>
+            <p>Regole chiare, gestione seria e gruppi accesi su moduli, scambi e strategie.</p>
+          </div>
+          <div class="info-card glass reveal">
+            <h3>Fanta F1</h3>
+            <p>Pronostici, strategie e classifiche per chi ama ogni dettaglio del weekend.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALL OF FAME (solo Modesto_87) -->
+    <section id="hall" class="section section-alt-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Hall of Fame</h2>
+          <p>Chi guida la community con esempio e correttezza.</p>
+        </div>
+        <div class="hall-card liquid-glass reveal">
+          <div class="hall-media">
+            <img src="modesto87.jpg" alt="Modesto_87" class="hall-img" />
+          </div>
+          <div class="hall-content">
+            <h3>Modesto_87</h3>
+            <p>Fondatore e anima della community. Sempre presente, corretto e competitivo. Coordinamento gare, contenuti e supporto costante.</p>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://www.twitch.tv/modesto_87__" target="_blank" rel="noopener">Segui su Twitch</a>
+              <a class="btn btn-outline" href="https://discord.gg/RNuHYhWRgX" target="_blank" rel="noopener">Scrivi su Discord</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIAL (parallax) -->
+    <section id="community" class="section parallax">
+      <div class="parallax-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Social & community</h2>
+          <p>Seria e attiva: entra e trova aiuto, divertimento e rispetto.</p>
+        </div>
+        <div class="social-grid">
+          <a class="social-btn reveal" href="https://www.twitch.tv/modesto_87__" target="_blank" rel="noopener">Twitch</a>
+          <a class="social-btn reveal" href="https://www.instagram.com/modesto_87" target="_blank" rel="noopener">Instagram</a>
+          <a class="social-btn reveal" href="https://discord.gg/RNuHYhWRgX" target="_blank" rel="noopener">Discord</a>
+          <a class="social-btn reveal" href="https://t.me/Modesto_87" target="_blank" rel="noopener">Telegram</a>
+          <a class="social-btn reveal" href="https://chat.whatsapp.com/LSBRqLHR8cH0fFjAbF7sfc" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ASSISTENZA -->
+    <section id="assistenza" class="section section-alt-contrast">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Assistenza & ruoli Discord</h2>
+          <p>Per ruoli, campionati o canali: si apre sempre un ticket dedicato.</p>
+        </div>
+
+        <div class="assist-grid">
+          <div class="assist-card glass reveal">
+            <h3>Procedura</h3>
+            <ol class="steps">
+              <li><strong>Entra:</strong> nel server Discord.</li>
+              <li><strong>Vai:</strong> nella sezione ticket.</li>
+              <li><strong>Apri:</strong> un ticket con richiesta chiara.</li>
+            </ol>
+            <a class="btn btn-primary" href="https://discord.gg/RNuHYhWRgX" target="_blank" rel="noopener">Vai al server Discord</a>
+          </div>
+          <div class="assist-card glass reveal">
+            <h3>Perché ticket</h3>
+            <p>Ogni richiesta è tracciata e gestita con ordine, senza messaggi persi. Serietà e rispetto prima di tutto.</p>
+          </div>
+        </div>
+
+        <div class="ticket-box liquid-glass reveal">
+          <p><strong>Procedura obbligatoria:</strong> aprire un ticket per assistenza e aggiunta ruoli. Nessuna eccezione.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div class="footer-brand">
+        <span class="brand-logo">M87</span>
+        <span class="brand-text">Modesto_87</span>
+      </div>
+      <p class="foot-note">© 2025 Modesto_87. Tutti i diritti riservati.</p>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="#dashboard" class="foot-link">Dashboard</a>
+        <a href="#campionati" class="foot-link">Campionati</a>
+        <a href="#live" class="foot-link">Live serali</a>
+        <a href="#fantasy" class="foot-link">Fantasy</a>
+        <a href="#hall" class="foot-link">Hall of Fame</a>
+        <a href="#community" class="foot-link">Community</a>
+        <a href="#assistenza" class="foot-link">Assistenza</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
